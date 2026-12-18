@@ -1,0 +1,71 @@
+{
+  "month": 6,
+  "farms": [
+    {
+      "name": "Fazenda Cerrado Alto",
+      "region": "Cerrado Mineiro",
+      "country": "Brazil",
+      "altitude_m": 1100,
+      "harvest_start": 5,
+      "harvest_end": 9,
+      "process": "natural",
+      "visit_days": 2,
+      "cup_score": 86
+    },
+    {
+      "name": "Sítio Sul de Minas",
+      "region": "Sul de Minas",
+      "country": "Brazil",
+      "altitude_m": 1000,
+      "harvest_start": 5,
+      "harvest_end": 9,
+      "process": "honey",
+      "visit_days": 2,
+      "cup_score": 85
+    },
+    {
+      "name": "Finca Huila Alta",
+      "region": "Huila",
+      "country": "Colombia",
+      "altitude_m": 1600,
+      "harvest_start": 4,
+      "harvest_end": 7,
+      "process": "washed",
+      "visit_days": 3,
+      "cup_score": 88
+    },
+    {
+      "name": "Yirgacheffe Garden",
+      "region": "Yirgacheffe",
+      "country": "Ethiopia",
+      "altitude_m": 2000,
+      "harvest_start": 10,
+      "harvest_end": 1,
+      "process": "washed",
+      "visit_days": 3,
+      "cup_score": 90
+    },
+    {
+      "name": "Antigua Volcán",
+      "region": "Antigua",
+      "country": "Guatemala",
+      "altitude_m": 1550,
+      "harvest_start": 11,
+      "harvest_end": 3,
+      "process": "washed",
+      "visit_days": 2,
+      "cup_score": 87
+    },
+    {
+      "name": "Tarrazú Loma",
+      "region": "Tarrazú",
+      "country": "Costa Rica",
+      "altitude_m": 1900,
+      "harvest_start": 11,
+      "harvest_end": 2,
+      "process": "honey",
+      "visit_days": 2,
+      "cup_score": 89
+    }
+  ]
+}
